@@ -1,4 +1,8 @@
-# Robô de Relatório de Vendas
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Robô de Relatório de Vendas" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
 Robô de automação web (RPA) que entra num portal, baixa a planilha de vendas do mês, calcula os indicadores e envia um resumo com o relatório em anexo. Ele foi pensado para rodar sozinho (cron, agendador do Windows, chamado por outro sistema), então cada tipo de falha termina com um código de saída diferente e o robô nunca finge que deu certo.
 
